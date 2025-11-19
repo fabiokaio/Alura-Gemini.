@@ -1,0 +1,58 @@
+body{
+    left :0;
+    padding: 15px;
+    background-image: repeating-linear-gradient(to top,rgb(0,0,0), rgb(8, 207, 200),rgb(25,212,125), rgb(50, 200, 200), rgb(0, 0, 0));
+}
+header{
+    color: rgb(39, 39, 234);
+    text-align: left;
+    padding: 15px;
+    height: 50px;
+    border-radius: 15px;
+    border: 5px solid transparent; /* Adiciona uma borda para o gradiente */
+    background: linear-gradient(to right, rgb(8, 207, 200), rgb(25, 212, 125)) border-box; /* Gradiente para a borda */
+}
+main{
+    color: white;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+a{
+    color: white;
+    text-decoration: none; /* Remove o sublinhado padrão dos links */
+}
+footer{
+    position: flex;
+    display: flex;
+    justify-content: space-around; /* Espaça os itens uniformemente */
+    align-items: center; /* Alinha os itens verticalmente */
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 20px;
+    padding:20px;
+    background-color: rgba(0, 0, 0,.10); /* Um tom mais escuro de verde */
+    color: white;
+    /* box-shadow: 0 -4px 8px rgba(0, 0, 0, 0.60);*/
+}
+
+.cartao {
+    margin:20px;
+    padding: 30px;
+    text-align: center;
+    border-radius:12px;
+    background-color:rgb(4, 2, 105);
+    width:400px;
+    height:400px;
+    box-shadow:3px 3px 3px 3px rgba(0, 0, 0,0.6);
+    transition: transform 0.3s ease-in-out; /* Adiciona uma transição suave */
+    font-size: 22px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.cartao:hover {
+    transform: scale(1.05); /* Aumenta o cartão em 5% no hover */
+}
